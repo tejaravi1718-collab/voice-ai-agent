@@ -31,7 +31,7 @@ def decide(conn, store):
                 status == "reschedule_requested" and not wanted):
             if free[slot]:
                 free[slot].pop(0)   # hold the slot until a person decides
-            why = ", ".join(problems) or f"visit status is {status}"
+            why = ", ".join(problems) or ("not called yet" if status == "booked" else f"status is {status}")
             note(customer_id, "human", f"{why}; slot {slot} held", True)
         elif wanted and wanted != slot:
             move.append((customer_id, wanted))
