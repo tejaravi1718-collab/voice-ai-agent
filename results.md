@@ -13,16 +13,16 @@ Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
 Customer: 7
 Agent: A team member will call you.
 Agent: [Sent to a human]
-Agent: 1 human - visit status is needs_human; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 1 human - status is needs_human; slot 09-11 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -37,16 +37,16 @@ Customer: (no answer)
 Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
 Customer: (no answer)
 Agent: [Sent to a human]
-Agent: 1 human - visit status is no_answer; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 1 human - status is no_answer; slot 09-11 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -67,15 +67,15 @@ Agent: Which time do you prefer: 09-11, 11-13, 14-16 or 16-18?
 Customer: 09-11
 Agent: [Sent to a human]
 Agent: 1 human - will not be home; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -96,15 +96,15 @@ Agent: Which time do you prefer: 09-11, 11-13, 14-16 or 16-18?
 Customer: Come sometime after lunch, maybe
 Agent: [Sent to a human]
 Agent: 1 human - unclear answer; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -123,18 +123,18 @@ Agent: Please tell me a landmark near your address.
 Customer: near SBI bank
 Agent: Which time do you prefer: 09-11, 11-13, 14-16 or 16-18?
 Customer: 11-13
-Agent: Sorry, 11-13 is full. A person will call you with other times.
+Agent: Sorry, 11-13 is full. Free slots: 09-11, 14-16, 16-18. A person will call you to confirm.
 Agent: [Sent to a human]
 Agent: 1 human - requested slot is full; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -152,15 +152,15 @@ Customer: There is a burning smell from the AC
 Agent: Please stop using the appliance and keep away from it. A person will call you.
 Agent: [Sent to a human]
 Agent: 1 human - urgent safety risk; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -182,15 +182,15 @@ Customer: 09-11
 Agent: I don't know that. A person will call you.
 Agent: [Sent to a human]
 Agent: 1 human - unanswered question; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot
@@ -204,16 +204,16 @@ Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
 Customer: Do not call me again
 Agent: Understood. We will not call you again.
 Agent: [Sent to a human]
-Agent: 1 human - visit status is needs_human; slot 09-11 held
-Agent: 2 human - visit status is booked; slot 09-11 held
-Agent: 3 human - visit status is booked; slot 09-11 held
-Agent: 4 human - visit status is booked; slot 11-13 held
-Agent: 5 human - visit status is booked; slot 11-13 held
-Agent: 6 human - visit status is booked; slot 11-13 held
-Agent: 7 human - visit status is booked; slot 14-16 held
-Agent: 8 human - visit status is booked; slot 14-16 held
-Agent: 9 human - visit status is booked; slot 16-18 held
-Agent: 10 human - visit status is booked; slot 16-18 held
+Agent: 1 human - status is needs_human; slot 09-11 held
+Agent: 2 human - not called yet; slot 09-11 held
+Agent: 3 human - not called yet; slot 09-11 held
+Agent: 4 human - not called yet; slot 11-13 held
+Agent: 5 human - not called yet; slot 11-13 held
+Agent: 6 human - not called yet; slot 11-13 held
+Agent: 7 human - not called yet; slot 14-16 held
+Agent: 8 human - not called yet; slot 14-16 held
+Agent: 9 human - not called yet; slot 16-18 held
+Agent: 10 human - not called yet; slot 16-18 held
 Agent: 11 waiting - 09-11 is full, stays on waiting list
 Agent: 12 waiting - 11-13 is full, stays on waiting list
 Agent: 13 scheduled - 14-16: From waiting list, fills a free slot

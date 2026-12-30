@@ -26,12 +26,15 @@ def build(conn, store, ask=input, say=print):
         return {"reasons": record["reasons"]}
 
     def handoff(s):
+        if s["reasons"]:
+            conn.execute("UPDATE visits SET status = 'needs_human' WHERE customer_id = %s",
+                         (s["customer_id"],))
         store.handoffs.insert_one({"customer_id": s["customer_id"],
                                    "reasons": s["reasons"] or [s["choice"]],
                                    "created_at": datetime.now(timezone.utc)})
         say("[Sent to a human]")
         return {}
-
+    
     def schedule(s):
         for e in decide(conn, store):
             say(f"{e['customer_id']} {e['action']} - {e['reason']}")

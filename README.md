@@ -24,6 +24,7 @@ LANGSMITH_TRACING=true
 LANGSMITH_API_KEY=
 LANGSMITH_PROJECT=voice-ai-agent
 # set LANGSMITH_ENDPOINT if your account is not in the default region
+Database queries: [QUERIES.md](QUERIES.md).
 ```
 
 ## Run
@@ -55,5 +56,5 @@ python run_tests.py     # 8 test cases (resets the data)
 - Text only: no telephony or speech.
 - Keyword rules cover only the listed Hindi and English phrases.
 - No delayed retry for unanswered calls.
-- A person, not the agent, offers other times when a slot is full.
+- The agent lists free slots, but a person confirms the new time.
 - LLM extraction can vary between runs.

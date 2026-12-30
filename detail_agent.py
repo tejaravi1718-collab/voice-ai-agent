@@ -75,7 +75,10 @@ def run_details(conn, customer_id, choice, ask=input, say=print):
     wanted = data.get("preferred_slot")
     full = bool(wanted) and slot_is_full(conn, wanted, customer_id)
     if full:
-        say(f"Sorry, {wanted} is full. A person will call you with other times.")
+        free = [s for s in ["09-11", "11-13", "14-16", "16-18"]
+                if not slot_is_full(conn, s, customer_id)]
+        say(f"Sorry, {wanted} is full. Free slots: {', '.join(free) or 'none'}. "
+            "A person will call you to confirm.")
 
     checks = {
         "urgent safety risk": urgent,
